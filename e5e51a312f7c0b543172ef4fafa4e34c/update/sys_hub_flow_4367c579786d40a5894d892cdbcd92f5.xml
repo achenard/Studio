@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+  <sys_hub_flow action="INSERT_OR_UPDATE">
+    <sys_id>4367c579786d40a5894d892cdbcd92f5</sys_id>
+    <sys_scope display_value="x_snc_army_vehic_0">e5e51a312f7c0b543172ef4fafa4e34c</sys_scope>
+    <sys_update_name>sys_hub_flow_4367c579786d40a5894d892cdbcd92f5</sys_update_name>
+    <access>public</access>
+    <active>false</active>
+    <annotation/>
+    <category/>
+    <description>Updates facility spots when a vehicle registration is completed. Decrements on approval, increments when temporary passes expire.</description>
+    <flow_priority>MEDIUM</flow_priority>
+    <generation_source>fluent</generation_source>
+    <internal_name>update_spots_available</internal_name>
+    <label_cache>[{"name":"Updated_1.current.x_snc_army_vehic_0_facility","label":"Trigger - Record Updated➛x_snc_army_vehic_0_vehicle_registration Record➛X Snc Army Vehic 0 Facility","type":"reference","base_type":"reference","usedInstances":{"70b02fe1-26bc-446e-807f-18ee434195b4":["conditions"],"9498d2cc-b277-48fa-8f02-a0ac3bbee0b6":["conditions"]},"attributes":{}},{"name":"70b02fe1-26bc-446e-807f-18ee434195b4.Record","label":"70b02fe1-26bc-446e-807f-18ee434195b4➛Record","type":"reference","base_type":"reference","usedInstances":{"5813295a-8df8-4153-953b-11e25cbcb678":["record"]},"attributes":{}},{"name":"Updated_1.current.x_snc_army_vehic_0_pass_type","label":"Trigger - Record Updated➛x_snc_army_vehic_0_vehicle_registration Record➛X Snc Army Vehic 0 Pass Type","type":"string","base_type":"string","usedInstances":{"34793995-cc90-4553-ba85-772bf44a78f9":["condition"]},"attributes":{}},{"name":"Updated_1.current","label":"Trigger - Record Updated➛x_snc_army_vehic_0_vehicle_registration Record","type":"reference","base_type":"reference","usedInstances":{"f6e1551a-e42f-4ee3-9cf7-23b4063bfd56":["record"]},"attributes":{}},{"name":"9498d2cc-b277-48fa-8f02-a0ac3bbee0b6.Record","label":"9498d2cc-b277-48fa-8f02-a0ac3bbee0b6➛Record","type":"reference","base_type":"reference","usedInstances":{"61f57223-c035-4e3a-8295-51b3b45956da":["record"]},"attributes":{}}]</label_cache>
+    <name>Update Spots Available</name>
+    <run_as>user</run_as>
+    <run_with_roles/>
+    <show_draft_actions>false</show_draft_actions>
+    <status>draft</status>
+    <sys_policy/>
+    <type>flow</type>
+    <version>2</version>
+  <version_record/>
+    </sys_hub_flow>
+  <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=4367c579786d40a5894d892cdbcd92f5^sys_idNOT IN85d2b93e49fc41e083ce9c4c61ef2564"/>
+  <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+    <sys_id>85d2b93e49fc41e083ce9c4c61ef2564</sys_id>
+    <sys_scope display_value="x_snc_army_vehic_0">e5e51a312f7c0b543172ef4fafa4e34c</sys_scope>
+    <category/>
+    <comment/>
+    <flow>4367c579786d40a5894d892cdbcd92f5</flow>
+    <name>Updated</name>
+    <trigger_definition>bb695e60c31322002841b63b12d3aea5</trigger_definition>
+    <trigger_inputs>H4sIAAAAAAAAA71YTW/bMAz9K4JOG5ABHXYLsMO2rkCAbgXWdjsUhaBYtC1MoTKJTmoU+e+D/JH6q03aODkFpmTy8fFRonP3yMnpJAE3Q08SI7jO/UzxKecTbuQcDJ/yGzk3wCdcI4FDaW7yJfApp2AWKBdhTcESUAFS+WqUWh3BpfbEp3f3E76QqCRZl/MpuQwm3DoFjk8/np1NeOGi8scnfCVNFp4fhMdISLfIxQpSHYmz8teAcJBoT06SthiCa780Mv/91hcvNJgqZx85vaQvEekV8GksjYeQjTbKAZa5LKWTC6AA/5HTABedfNo0bjaTfTj/lSH7kwKyWw+OFUT2CpAYrUCYcm3/AlRJDVTAZSjWKaDIPLjacV2OPs/7E1j4aGS5m9BWbi/Be5EwSeT0PCPwwbVUq8B2wBBEyDevrcU1eK9t+CXSmPQrUrK+oxqPPK4ZLF6XJVcTHl9WAa/Q5CxEja0r85k9baxRhBdmC5lUlYivwUBEIbuK9PjWN59+aO8D6NIQMt/CQItiHyg/LX44LpK5pbQZvo781VLaIkGieg6OPxDPq7vFb+WwaqfR6Ze29fBDZ6u25wHtIeHxeiQ2ds1meHhbSMx7Igi+NTKJOYssEjzQiLKLrYPE2QzVc3HbO8ZSu4z+vhz2aQd7pyCWmaH3J5R3gCE0NpXdhNzV98DacVT+hGtYf+Np+grZ9wcKolWsuMD94fIuQHQKbpFFmXOAVBxtUMekOuZoUg+WfnSTNyHUo8updGZR1Bk3tFZD7cisYz6OwtqIdipiHMF9s6h0NZp2NVYv+ZFmvagRqybckyT4/KlPeW9hBNKbCQ1gGuKkzfJaInlBVkilRMPdtsEWVoE5b3BVVUBoXGbk+abBpLDYGNkzD6JBcvD3prl9tEFx6Ea0rrgNwzA84vlgEYSNB0dAHbOKAFBsnjNKgcXWGLvWmBQ4xjyo0IaidMGcW4aWmDsJnLd9N/XHwbJ6nZ5qGY84DHYw7RLqeFfnTbnrcPFnqP9lIKJUYlLehbUaLqxjIKOUlVtYuWXUbog6n0PRmO5hBS7vJRSMLFsqSWPGkmYtc99rbB0XDVXd/CYPrYWlFE7ROvWRXPwpA0ne6JqK+07btK3j980AoCFRbzb3/wF3xDfLPBMAAA==</trigger_inputs>
+    <trigger_outputs/>
+    <trigger_type>record_update</trigger_type>
+  </sys_hub_trigger_instance_v2>
+  <sys_hub_action_instance_v2 action="delete_multiple" query="flow=4367c579786d40a5894d892cdbcd92f5^sys_idNOT IN70b02fe126bc446e807f18ee434195b4,5813295a8df84153953b11e25cbcb678,f6e1551ae42f4ee39cf723b4063bfd56,9498d2ccb27748fa8f02a0ac3bbee0b6,61f57223c0354e3a829551b3b45956da"/>
+  <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+    <sys_id>70b02fe126bc446e807f18ee434195b4</sys_id>
+    <sys_scope display_value="x_snc_army_vehic_0">e5e51a312f7c0b543172ef4fafa4e34c</sys_scope>
+    <action_type>9d09f99587003300663ca1bb36cb0ba3</action_type>
+    <action_type_parent>9d09f99587003300663ca1bb36cb0ba3</action_type_parent>
+    <active>true</active>
+    <comment>Look up the associated facility</comment>
+    <display_text/>
+    <flow>4367c579786d40a5894d892cdbcd92f5</flow>
+    <generation_source/>
+    <order>1</order>
+    <parent_ui_id/>
+    <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+    <ui_id>70b02fe1-26bc-446e-807f-18ee434195b4</ui_id>
+    <updation_source/>
+    <values>H4sIAAAAAAAAA52SQUvEQAyF/0vOZdFrwYM/Qi8iIWZSNjCdGTJpsZT+d7HIOtBlWb0mj/e+F/K2QqJRoIeazdGXItDBTHG6zKgydBC0lkjL63FT2bT4M7vOAv1AsUoHhYxGcTHoV9hde+BzVhbYtu4SyjkFdc2ptqlLRQ1P6/pSArkEfDzxZCbJT59YEyPZuOAsZ2V8wIFYo/qybVco/+90f6vfCm0zp4/YnvJG3pH7tvhutJ0Bd6AWTQccp+haoqAJZwsVyQSHPKWAxN9lGvKpCg5q1X/ER9wrir8/xfsXZGptIIsCAAA=</values>
+  </sys_hub_action_instance_v2>
+  <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+    <sys_id>5813295a8df84153953b11e25cbcb678</sys_id>
+    <sys_scope display_value="x_snc_army_vehic_0">e5e51a312f7c0b543172ef4fafa4e34c</sys_scope>
+    <action_type>f9d01dd2c31332002841b63b12d3aea1</action_type>
+    <action_type_parent>f9d01dd2c31332002841b63b12d3aea1</action_type_parent>
+    <active>true</active>
+    <comment>Decrement spots available by 1</comment>
+    <display_text/>
+    <flow>4367c579786d40a5894d892cdbcd92f5</flow>
+    <generation_source/>
+    <order>2</order>
+    <parent_ui_id/>
+    <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+    <ui_id>5813295a-8df8-4153-953b-11e25cbcb678</ui_id>
+    <updation_source/>
+    <values>H4sIAAAAAAAAA7WRT0vEMBDFv8qSk0KztGvcXQsePHjwqAcvomGaTjGSpCGZBkvJd5ftgvgHtB48zjAz7zfvPUzMgUVWM4LGoJyLgiUww6H5KqNTEoIdZcJnrWQpO1DaaBpZwVodvYHxftFwVEF7ulKkE7K6AxOxYB4CWCQMrJ4Yjf4LSM7FO19A1Yf2A9s07cqm3HRY8c22UVyILfJ9uet4tUcUZ6K6OG/E+m7ey/k7798PLP6h7dVg0ZHU7acnZvb4s8HR9xQlJNDm4MTlCyQ4CtceQsQbRydqCAEdrX9fP13xVfV0fbsorn+TXh4+Wm+AUB4NyvnxDeIYxluiAgAA</values>
+  </sys_hub_action_instance_v2>
+  <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+    <sys_id>f6e1551ae42f4ee39cf723b4063bfd56</sys_id>
+    <sys_scope display_value="x_snc_army_vehic_0">e5e51a312f7c0b543172ef4fafa4e34c</sys_scope>
+    <action_type>89ce8a4187120010663ca1bb36cb0be3</action_type>
+    <action_type_parent>89ce8a4187120010663ca1bb36cb0be3</action_type_parent>
+    <active>true</active>
+    <comment>Wait until end date arrives</comment>
+    <display_text/>
+    <flow>4367c579786d40a5894d892cdbcd92f5</flow>
+    <generation_source/>
+    <order>4</order>
+    <parent_ui_id>34793995-cc90-4553-ba85-772bf44a78f9</parent_ui_id>
+    <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+    <ui_id>f6e1551a-e42f-4ee3-9cf7-23b4063bfd56</ui_id>
+    <updation_source/>
+    <values>H4sIAAAAAAAAA62QwUrEQAyG3yUnhbLotSd9AfeiXkSG7CRbI9PMMJMWS5l3l+7Csq4oFTyF5P9DvvwvMyj2DC0Y7gK7Q9PAiGFYhh+uqHeY+8mN/Cbe3RxrYJe5k2IZTaJCAyQlBZye/7xYfJZk995kZGj3GAo3kDBjz8YZ2hlsSheAtTYn7sw+ZjpjnuenRGhM7nbjh5xZrdbvhD/ZVvNQ9EPPak7oC5CPSrI8V34PkpXcArB9eIyE0907jng83nZls+NOVEW77f4gX11fGFjpJK3K/3/vrY7pLI5aXz8BGTqZvnACAAA=</values>
+  </sys_hub_action_instance_v2>
+  <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+    <sys_id>9498d2ccb27748fa8f02a0ac3bbee0b6</sys_id>
+    <sys_scope display_value="x_snc_army_vehic_0">e5e51a312f7c0b543172ef4fafa4e34c</sys_scope>
+    <action_type>9d09f99587003300663ca1bb36cb0ba3</action_type>
+    <action_type_parent>9d09f99587003300663ca1bb36cb0ba3</action_type_parent>
+    <active>true</active>
+    <comment>Look up facility for spot increment</comment>
+    <display_text/>
+    <flow>4367c579786d40a5894d892cdbcd92f5</flow>
+    <generation_source/>
+    <order>5</order>
+    <parent_ui_id>34793995-cc90-4553-ba85-772bf44a78f9</parent_ui_id>
+    <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+    <ui_id>9498d2cc-b277-48fa-8f02-a0ac3bbee0b6</ui_id>
+    <updation_source/>
+    <values>H4sIAAAAAAAAA52SQUvEQAyF/0vOZdFrwYM/Qi8iIWZSNjCdGTJpsZT+d7HIOtBlWb0mj/e+F/K2QqJRoIeazdGXItDBTHG6zKgydBC0lkjL63FT2bT4M7vOAv1AsUoHhYxGcTHoV9hde+BzVhbYtu4SyjkFdc2ptqlLRQ1P6/pSArkEfDzxZCbJT59YEyPZuOAsZ2V8wIFYo/qybVco/+90f6vfCm0zp4/YnvJG3pH7tvhutJ0Bd6AWTQccp+haoqAJZwsVyQSHPKWAxN9lGvKpCg5q1X/ER9wrir8/xfsXZGptIIsCAAA=</values>
+  </sys_hub_action_instance_v2>
+  <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+    <sys_id>61f57223c0354e3a829551b3b45956da</sys_id>
+    <sys_scope display_value="x_snc_army_vehic_0">e5e51a312f7c0b543172ef4fafa4e34c</sys_scope>
+    <action_type>f9d01dd2c31332002841b63b12d3aea1</action_type>
+    <action_type_parent>f9d01dd2c31332002841b63b12d3aea1</action_type_parent>
+    <active>true</active>
+    <comment>Increment spots available by 1 after temporary pass expires</comment>
+    <display_text/>
+    <flow>4367c579786d40a5894d892cdbcd92f5</flow>
+    <generation_source/>
+    <order>6</order>
+    <parent_ui_id>34793995-cc90-4553-ba85-772bf44a78f9</parent_ui_id>
+    <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+    <ui_id>61f57223-c035-4e3a-8295-51b3b45956da</ui_id>
+    <updation_source/>
+    <values>H4sIAAAAAAAAA7WRT0vEMBDFv8qSk2K71Lq43YIHDx486sGLaJhOphhJ0pBMi6Xku8t2QfwD2j14nGFm3m/ee5yEA0uiFgyNITkXmRjA9Pvmm4wOJQQ7yoFeNMpCtoDaaB5FJpSO3sD4sGg4YtCer5H1QKJuwUTKhIcAlpiCqCfBo/8GklL2wRcIu6A+sU3TbrOrVImYN+V2m2+qFvKqLcocCsCLpiEqmsv1/byX0k/e4w8s/kF12FtyLLX68sTMHn83OPqOo4QBtNk7cfUKAxyEaw8h0q3jE+xDIMfrv9dPV2er8+ebu0Vx/Zv08vDJegNM8mBQSk/vr2xmNqICAAA=</values>
+  </sys_hub_action_instance_v2>
+  <sys_hub_alias_mapping action="delete_multiple" query="source_id=70b02fe126bc446e807f18ee434195b4"/>
+  <sys_hub_alias_mapping action="delete_multiple" query="source_id=5813295a8df84153953b11e25cbcb678"/>
+  <sys_hub_alias_mapping action="delete_multiple" query="source_id=f6e1551ae42f4ee39cf723b4063bfd56"/>
+  <sys_hub_alias_mapping action="delete_multiple" query="source_id=9498d2ccb27748fa8f02a0ac3bbee0b6"/>
+  <sys_hub_alias_mapping action="delete_multiple" query="source_id=61f57223c0354e3a829551b3b45956da"/>
+  <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=4367c579786d40a5894d892cdbcd92f5^sys_idNOT IN34793995cc904553ba85772bf44a78f9"/>
+  <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+    <sys_id>34793995cc904553ba85772bf44a78f9</sys_id>
+    <sys_scope display_value="x_snc_army_vehic_0">e5e51a312f7c0b543172ef4fafa4e34c</sys_scope>
+    <comment/>
+    <flow>4367c579786d40a5894d892cdbcd92f5</flow>
+    <logic_definition>af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+    <order>3</order>
+    <ui_id>34793995-cc90-4553-ba85-772bf44a78f9</ui_id>
+    <values>H4sIAAAAAAAAA62QzWoDMQyE30XnJaTXhR5y7D3tpQSj2Eoj6j8k7abG+N3D0hTyAL3NfDNIMB3KYnUxPZaDKn9lmD9PE6wojOdI+msDeVYu+bixt7z1H0HLmNg/o1uR70sst2fGf7pDxkQwgy85sHHJsD2Ly8Z6f68BjYJ72flFhLLtfpxm71BScytd2bu9q6jqrFUa49Uo1SIoDSYIrDVi+/ifa/7KMQg99qgomMhIYO5jAvXC1Q7eeCWYLxiVxmncAQbUPUBMAQAA</values>
+  </sys_hub_flow_logic_instance_v2>
+</record_update>

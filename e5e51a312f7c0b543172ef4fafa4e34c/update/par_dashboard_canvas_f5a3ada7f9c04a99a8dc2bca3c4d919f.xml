@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="par_dashboard_canvas">
+  <par_dashboard_canvas action="INSERT_OR_UPDATE">
+    <sys_id>f5a3ada7f9c04a99a8dc2bca3c4d919f</sys_id>
+    <sys_scope display_value="x_snc_army_vehic_0">e5e51a312f7c0b543172ef4fafa4e34c</sys_scope>
+    <sys_update_name>par_dashboard_canvas_f5a3ada7f9c04a99a8dc2bca3c4d919f</sys_update_name>
+    <dashboard>01f702a4dd5c483c8b5543531a7ae97e</dashboard>
+    <dashboard_tab>89d5e197d7d5476b8972681f0556d449</dashboard_tab>
+  </par_dashboard_canvas>
+</record_update>

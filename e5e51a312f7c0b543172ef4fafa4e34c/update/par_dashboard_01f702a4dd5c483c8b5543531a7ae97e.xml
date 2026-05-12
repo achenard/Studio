@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="par_dashboard">
+  <par_dashboard action="INSERT_OR_UPDATE">
+    <sys_id>01f702a4dd5c483c8b5543531a7ae97e</sys_id>
+    <sys_scope display_value="x_snc_army_vehic_0">e5e51a312f7c0b543172ef4fafa4e34c</sys_scope>
+    <sys_update_name>par_dashboard_01f702a4dd5c483c8b5543531a7ae97e</sys_update_name>
+    <active>true</active>
+    <name>Parking Request Management Dashboard</name>
+  </par_dashboard>
+</record_update>

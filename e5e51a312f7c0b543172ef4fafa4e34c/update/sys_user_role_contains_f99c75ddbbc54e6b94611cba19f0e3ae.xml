@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role_contains">
+  <sys_user_role_contains action="INSERT_OR_UPDATE">
+    <sys_id>f99c75ddbbc54e6b94611cba19f0e3ae</sys_id>
+    <sys_scope display_value="x_snc_army_vehic_0">e5e51a312f7c0b543172ef4fafa4e34c</sys_scope>
+    <sys_update_name>sys_user_role_contains_f99c75ddbbc54e6b94611cba19f0e3ae</sys_update_name>
+    <contains name="canvas_user">abdf88e907884374a9e9a29cd603c553</contains>
+    <role name="x_snc_army_vehic_0.workspace_user">a286e457941c42fc8a04517d701b9a22</role>
+  </sys_user_role_contains>
+</record_update>

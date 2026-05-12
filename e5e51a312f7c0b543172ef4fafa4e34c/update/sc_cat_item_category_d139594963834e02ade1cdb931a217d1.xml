@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_category">
+  <sc_cat_item_category action="INSERT_OR_UPDATE">
+    <sys_id>d139594963834e02ade1cdb931a217d1</sys_id>
+    <sys_scope display_value="x_snc_army_vehic_0">e5e51a312f7c0b543172ef4fafa4e34c</sys_scope>
+    <sys_update_name>sc_cat_item_category_d139594963834e02ade1cdb931a217d1</sys_update_name>
+    <sc_cat_item>f837a9d7bcac49b6aadf685bcd5f2077</sc_cat_item>
+    <sc_category>e15706fc0a0a0aa7007fc21e1ab70c2f</sc_category>
+  </sc_cat_item_category>
+</record_update>

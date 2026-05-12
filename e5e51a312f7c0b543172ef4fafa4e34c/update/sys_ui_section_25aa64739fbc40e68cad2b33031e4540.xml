@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+  <sys_ui_section caption="" section_id="25aa64739fbc40e68cad2b33031e4540" sys_domain="global" table="x_snc_army_vehic_0_vehicle_registration" view="Default view">
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>number</element>
+      <position>0</position>
+      <sys_id>c24d0e564a2147b3b779296b720b8126</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="" display_value="" name="x_snc_army_vehic_0_vehicle_registration" sys_domain="global" view="Default view">25aa64739fbc40e68cad2b33031e4540</sys_ui_section>
+      <sys_user/>
+      <type>element</type>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>state</element>
+      <position>1</position>
+      <sys_id>52251330cdc6464cb2126d86d6fe0e1f</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="" display_value="" name="x_snc_army_vehic_0_vehicle_registration" sys_domain="global" view="Default view">25aa64739fbc40e68cad2b33031e4540</sys_ui_section>
+      <sys_user/>
+      <type>element</type>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>assigned_to</element>
+      <position>2</position>
+      <sys_id>0c7f27095f6246c5a42180d796a061f3</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="" display_value="" name="x_snc_army_vehic_0_vehicle_registration" sys_domain="global" view="Default view">25aa64739fbc40e68cad2b33031e4540</sys_ui_section>
+      <sys_user/>
+      <type>element</type>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>short_description</element>
+      <position>3</position>
+      <sys_id>b47edeccaf2b46cc8607c58ecdcedef3</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="" display_value="" name="x_snc_army_vehic_0_vehicle_registration" sys_domain="global" view="Default view">25aa64739fbc40e68cad2b33031e4540</sys_ui_section>
+      <sys_user/>
+      <type>element</type>
+    </sys_ui_element>
+    <sys_ui_section action="INSERT_OR_UPDATE">
+      <caption/>
+      <header>false</header>
+      <name>x_snc_army_vehic_0_vehicle_registration</name>
+      <roles/>
+      <sys_domain>global</sys_domain>
+      <sys_id>25aa64739fbc40e68cad2b33031e4540</sys_id>
+      <sys_scope display_value="x_snc_army_vehic_0">e5e51a312f7c0b543172ef4fafa4e34c</sys_scope>
+      <sys_user/>
+      <title>false</title>
+      <view_name/>
+      <view>Default view</view>
+    </sys_ui_section>
+  </sys_ui_section>
+</record_update>

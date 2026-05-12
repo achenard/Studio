@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="x_snc_army_vehic_0_vehicle_registration">
+  <x_snc_army_vehic_0_vehicle_registration action="INSERT_OR_UPDATE">
+    <sys_id>45a45b86813d4fc09db129265dc56b0e</sys_id>
+    <sys_scope display_value="x_snc_army_vehic_0">e5e51a312f7c0b543172ef4fafa4e34c</sys_scope>
+    <sys_update_name>x_snc_army_vehic_0_vehicle_registration_45a45b86813d4fc09db129265dc56b0e</sys_update_name>
+    <short_description>Temporary pass for contractor vehicle</short_description>
+    <state>2</state>
+    <x_snc_army_vehic_0_end_date>2025-03-01</x_snc_army_vehic_0_end_date>
+    <x_snc_army_vehic_0_facility>demo_facility_2</x_snc_army_vehic_0_facility>
+    <x_snc_army_vehic_0_justification>Contractor needs access for 30-day project</x_snc_army_vehic_0_justification>
+    <x_snc_army_vehic_0_license_plate_number>XYZ-5678</x_snc_army_vehic_0_license_plate_number>
+    <x_snc_army_vehic_0_pass_type>temporary</x_snc_army_vehic_0_pass_type>
+    <x_snc_army_vehic_0_start_date>2025-02-01</x_snc_army_vehic_0_start_date>
+  </x_snc_army_vehic_0_vehicle_registration>
+</record_update>
