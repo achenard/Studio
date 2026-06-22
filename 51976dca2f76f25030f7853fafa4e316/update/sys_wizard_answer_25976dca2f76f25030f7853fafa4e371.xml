@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_wizard_answer">
+    <sys_wizard_answer action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <answer>B Team App Request</answer>
+        <button_label/>
+        <dependent_value/>
+        <element/>
+        <name>B Team App Request</name>
+        <next_question/>
+        <order>100</order>
+        <payload_name/>
+        <question display_value="Task" name="Task">de531d412f6232101e83cb2cbfa4e3d6</question>
+        <roles/>
+        <script/>
+        <sys_class_name>sys_wizard_answer</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-02 22:34:14</sys_created_on>
+        <sys_id>25976dca2f76f25030f7853fafa4e371</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>B Team App Request</sys_name>
+        <sys_package display_value="B Team App" source="x_snc_b_team_app">51976dca2f76f25030f7853fafa4e316</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="B Team App">51976dca2f76f25030f7853fafa4e316</sys_scope>
+        <sys_update_name>sys_wizard_answer_25976dca2f76f25030f7853fafa4e371</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-02 22:34:14</sys_updated_on>
+        <table/>
+        <target_url>x_snc_b_team_app_request.do</target_url>
+        <type>1</type>
+    </sys_wizard_answer>
+</record_update>

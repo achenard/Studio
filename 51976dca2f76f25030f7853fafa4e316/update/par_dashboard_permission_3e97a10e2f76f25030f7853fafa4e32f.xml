@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_permission">
+    <par_dashboard_permission action="INSERT_OR_UPDATE">
+        <can_read>true</can_read>
+        <can_share>true</can_share>
+        <can_write>true</can_write>
+        <dashboard display_value="B Team App Requests">b697a10e2f76f25030f7853fafa4e32a</dashboard>
+        <group/>
+        <owner>true</owner>
+        <role/>
+        <sys_class_name>par_dashboard_permission</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-02 22:34:19</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>3e97a10e2f76f25030f7853fafa4e32f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>b697a10e2f76f25030f7853fafa4e32a</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="B Team App" source="x_snc_b_team_app">51976dca2f76f25030f7853fafa4e316</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="B Team App">51976dca2f76f25030f7853fafa4e316</sys_scope>
+        <sys_update_name>par_dashboard_permission_3e97a10e2f76f25030f7853fafa4e32f</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-02 22:34:19</sys_updated_on>
+        <user display_value="Amy Administrator">6816f79cc0a8016401c5a33be04be441</user>
+    </par_dashboard_permission>
+</record_update>

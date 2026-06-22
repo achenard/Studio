@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="0a38a1822fb6f25030f7853fafa4e303" sys_domain="global" table="x_snc_b_team_app_request" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-02 22:37:00</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>8e38a1822fb6f25030f7853fafa4e374</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_snc_b_team_app_request" name="x_snc_b_team_app_request" sys_domain="global" view="Default view">0a38a1822fb6f25030f7853fafa4e303</sys_ui_form>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_b_team_app_request" sys_domain="global" view="Default view">8a38a1822fb6f25030f7853fafa4e308</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-02 22:37:00</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-02 22:37:00</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>8238a1822fb6f25030f7853fafa4e397</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_snc_b_team_app_request" name="x_snc_b_team_app_request" sys_domain="global" view="Default view">0a38a1822fb6f25030f7853fafa4e303</sys_ui_form>
+            <sys_ui_section caption="Notes" display_value="Notes" name="x_snc_b_team_app_request" sys_domain="global" view="Default view">0238a1822fb6f25030f7853fafa4e376</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-02 22:37:00</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_snc_b_team_app_request</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-02 22:37:00</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>0a38a1822fb6f25030f7853fafa4e303</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_snc_b_team_app_request</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="B Team App" source="x_snc_b_team_app">51976dca2f76f25030f7853fafa4e316</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="B Team App">51976dca2f76f25030f7853fafa4e316</sys_scope>
+            <sys_update_name>sys_ui_form_sections_0a38a1822fb6f25030f7853fafa4e303</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-02 22:37:00</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>
