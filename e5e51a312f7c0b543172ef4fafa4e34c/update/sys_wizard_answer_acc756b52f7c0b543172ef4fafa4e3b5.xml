@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_wizard_answer">
+    <sys_wizard_answer action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <answer>Vehicle Registration</answer>
+        <button_label/>
+        <dependent_value/>
+        <element/>
+        <name>Vehicle Registration</name>
+        <next_question/>
+        <order>100</order>
+        <payload_name/>
+        <question display_value="Task" name="Task">f974d1782f0232103172ef4fafa4e322</question>
+        <roles/>
+        <script/>
+        <sys_class_name>sys_wizard_answer</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-12 17:31:47</sys_created_on>
+        <sys_id>acc756b52f7c0b543172ef4fafa4e3b5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Vehicle Registration</sys_name>
+        <sys_package display_value="Army Vehicle Registration" source="x_snc_army_vehic_0">e5e51a312f7c0b543172ef4fafa4e34c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Army Vehicle Registration">e5e51a312f7c0b543172ef4fafa4e34c</sys_scope>
+        <sys_update_name>sys_wizard_answer_acc756b52f7c0b543172ef4fafa4e3b5</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-12 17:31:47</sys_updated_on>
+        <table/>
+        <target_url>x_snc_army_vehic_0_vehicle_registration.do</target_url>
+        <type>1</type>
+    </sys_wizard_answer>
+</record_update>

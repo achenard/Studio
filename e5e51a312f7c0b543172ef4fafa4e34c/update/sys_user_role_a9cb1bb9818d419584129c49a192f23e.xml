@@ -1,15 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
-  <sys_user_role action="INSERT_OR_UPDATE">
-    <sys_id>a9cb1bb9818d419584129c49a192f23e</sys_id>
-    <sys_scope display_value="x_snc_army_vehic_0">e5e51a312f7c0b543172ef4fafa4e34c</sys_scope>
-    <sys_update_name>sys_user_role_a9cb1bb9818d419584129c49a192f23e</sys_update_name>
-    <assignable_by/>
-    <can_delegate>true</can_delegate>
-    <description>Office Manager role for managing vehicle registration requests and facilities</description>
-    <elevated_privilege>false</elevated_privilege>
-    <grantable>true</grantable>
-    <name>x_snc_army_vehic_0.office_manager</name>
-    <scoped_admin>false</scoped_admin>
-    <suffix>office_manager</suffix>
-  </sys_user_role>
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description>Office Manager role for managing vehicle registration requests and facilities</description>
+        <elevated_privilege>false</elevated_privilege>
+        <federated_id>Ve347CCXf/ogYvLU0R+Ix53ipNyH8SMgT2bb43Kb0Io=</federated_id>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_snc_army_vehic_0.office_manager</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>office_manager</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-12 17:31:52</sys_created_on>
+        <sys_id>a9cb1bb9818d419584129c49a192f23e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_army_vehic_0.office_manager</sys_name>
+        <sys_package display_value="Army Vehicle Registration" source="x_snc_army_vehic_0">e5e51a312f7c0b543172ef4fafa4e34c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Army Vehicle Registration">e5e51a312f7c0b543172ef4fafa4e34c</sys_scope>
+        <sys_update_name>sys_user_role_a9cb1bb9818d419584129c49a192f23e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-12 17:31:52</sys_updated_on>
+    </sys_user_role>
 </record_update>

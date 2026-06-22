@@ -1,11 +1,24 @@
-<?xml version="1.0" encoding="UTF-8"?><record_update table="par_dashboard_tab">
-  <par_dashboard_tab action="INSERT_OR_UPDATE">
-    <sys_id>89d5e197d7d5476b8972681f0556d449</sys_id>
-    <sys_scope display_value="x_snc_army_vehic_0">e5e51a312f7c0b543172ef4fafa4e34c</sys_scope>
-    <sys_update_name>par_dashboard_tab_89d5e197d7d5476b8972681f0556d449</sys_update_name>
-    <active>true</active>
-    <dashboard>01f702a4dd5c483c8b5543531a7ae97e</dashboard>
-    <name>Overview</name>
-    <order>0</order>
-  </par_dashboard_tab>
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_tab">
+    <par_dashboard_tab action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <background_color/>
+        <dashboard display_value="Parking Request Management Dashboard">01f702a4dd5c483c8b5543531a7ae97e</dashboard>
+        <name>Overview</name>
+        <order>0</order>
+        <sys_class_name>par_dashboard_tab</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-12 17:31:44</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>89d5e197d7d5476b8972681f0556d449</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Overview</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Army Vehicle Registration" source="x_snc_army_vehic_0">e5e51a312f7c0b543172ef4fafa4e34c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Army Vehicle Registration">e5e51a312f7c0b543172ef4fafa4e34c</sys_scope>
+        <sys_update_name>par_dashboard_tab_89d5e197d7d5476b8972681f0556d449</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-12 17:31:44</sys_updated_on>
+    </par_dashboard_tab>
 </record_update>

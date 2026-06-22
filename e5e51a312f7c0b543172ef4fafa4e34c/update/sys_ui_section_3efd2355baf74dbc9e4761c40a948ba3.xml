@@ -1,98 +1,155 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update>
-  <sys_ui_section caption="Request Details" section_id="3efd2355baf74dbc9e4761c40a948ba3" sys_domain="global" table="x_snc_army_vehic_0_vehicle_registration" view="Default view">
-    <sys_ui_element action="INSERT_OR_UPDATE">
-      <element>.begin_split</element>
-      <position>0</position>
-      <sys_id>ff1b46680fc34fbab1765f0eb44d9452</sys_id>
-      <sys_ui_formatter/>
-      <sys_ui_section caption="Request Details" display_value="Request Details" name="x_snc_army_vehic_0_vehicle_registration" sys_domain="global" view="Default view">3efd2355baf74dbc9e4761c40a948ba3</sys_ui_section>
-      <sys_user/>
-      <type>.begin_split</type>
-    </sys_ui_element>
-    <sys_ui_element action="INSERT_OR_UPDATE">
-      <element>x_snc_army_vehic_0_facility</element>
-      <position>1</position>
-      <sys_id>1f52ad87a7034d68b19f6deb4105c2ab</sys_id>
-      <sys_ui_formatter/>
-      <sys_ui_section caption="Request Details" display_value="Request Details" name="x_snc_army_vehic_0_vehicle_registration" sys_domain="global" view="Default view">3efd2355baf74dbc9e4761c40a948ba3</sys_ui_section>
-      <sys_user/>
-      <type>element</type>
-    </sys_ui_element>
-    <sys_ui_element action="INSERT_OR_UPDATE">
-      <element>x_snc_army_vehic_0_pass_type</element>
-      <position>2</position>
-      <sys_id>6e7b2ced534c405186d15053238ae027</sys_id>
-      <sys_ui_formatter/>
-      <sys_ui_section caption="Request Details" display_value="Request Details" name="x_snc_army_vehic_0_vehicle_registration" sys_domain="global" view="Default view">3efd2355baf74dbc9e4761c40a948ba3</sys_ui_section>
-      <sys_user/>
-      <type>element</type>
-    </sys_ui_element>
-    <sys_ui_element action="INSERT_OR_UPDATE">
-      <element>x_snc_army_vehic_0_justification</element>
-      <position>3</position>
-      <sys_id>03c9c40891514a7988bc78a4498faaf5</sys_id>
-      <sys_ui_formatter/>
-      <sys_ui_section caption="Request Details" display_value="Request Details" name="x_snc_army_vehic_0_vehicle_registration" sys_domain="global" view="Default view">3efd2355baf74dbc9e4761c40a948ba3</sys_ui_section>
-      <sys_user/>
-      <type>element</type>
-    </sys_ui_element>
-    <sys_ui_element action="INSERT_OR_UPDATE">
-      <element>.split</element>
-      <position>10</position>
-      <sys_id>5d973630afd549af9a600f4a87023ce2</sys_id>
-      <sys_ui_formatter/>
-      <sys_ui_section caption="Request Details" display_value="Request Details" name="x_snc_army_vehic_0_vehicle_registration" sys_domain="global" view="Default view">3efd2355baf74dbc9e4761c40a948ba3</sys_ui_section>
-      <sys_user/>
-      <type>.split</type>
-    </sys_ui_element>
-    <sys_ui_element action="INSERT_OR_UPDATE">
-      <element>x_snc_army_vehic_0_license_plate_number</element>
-      <position>11</position>
-      <sys_id>664dab4285204daab5cd1fb3868fc441</sys_id>
-      <sys_ui_formatter/>
-      <sys_ui_section caption="Request Details" display_value="Request Details" name="x_snc_army_vehic_0_vehicle_registration" sys_domain="global" view="Default view">3efd2355baf74dbc9e4761c40a948ba3</sys_ui_section>
-      <sys_user/>
-      <type>element</type>
-    </sys_ui_element>
-    <sys_ui_element action="INSERT_OR_UPDATE">
-      <element>x_snc_army_vehic_0_start_date</element>
-      <position>12</position>
-      <sys_id>c5cea441e8d44888953b189b9aaf9869</sys_id>
-      <sys_ui_formatter/>
-      <sys_ui_section caption="Request Details" display_value="Request Details" name="x_snc_army_vehic_0_vehicle_registration" sys_domain="global" view="Default view">3efd2355baf74dbc9e4761c40a948ba3</sys_ui_section>
-      <sys_user/>
-      <type>element</type>
-    </sys_ui_element>
-    <sys_ui_element action="INSERT_OR_UPDATE">
-      <element>x_snc_army_vehic_0_end_date</element>
-      <position>13</position>
-      <sys_id>e2bc4a8d90884654b17ee0b8dc41dac3</sys_id>
-      <sys_ui_formatter/>
-      <sys_ui_section caption="Request Details" display_value="Request Details" name="x_snc_army_vehic_0_vehicle_registration" sys_domain="global" view="Default view">3efd2355baf74dbc9e4761c40a948ba3</sys_ui_section>
-      <sys_user/>
-      <type>element</type>
-    </sys_ui_element>
-    <sys_ui_element action="INSERT_OR_UPDATE">
-      <element>.end_split</element>
-      <position>20</position>
-      <sys_id>9f6617efcdf84136aa2ece8da616be53</sys_id>
-      <sys_ui_formatter/>
-      <sys_ui_section caption="Request Details" display_value="Request Details" name="x_snc_army_vehic_0_vehicle_registration" sys_domain="global" view="Default view">3efd2355baf74dbc9e4761c40a948ba3</sys_ui_section>
-      <sys_user/>
-      <type>.end_split</type>
-    </sys_ui_element>
-    <sys_ui_section action="INSERT_OR_UPDATE">
-      <caption>Request Details</caption>
-      <header>false</header>
-      <name>x_snc_army_vehic_0_vehicle_registration</name>
-      <roles/>
-      <sys_domain>global</sys_domain>
-      <sys_id>3efd2355baf74dbc9e4761c40a948ba3</sys_id>
-      <sys_scope display_value="x_snc_army_vehic_0">e5e51a312f7c0b543172ef4fafa4e34c</sys_scope>
-      <sys_user/>
-      <title>false</title>
-      <view_name/>
-      <view>Default view</view>
+    <sys_ui_section caption="Request Details" section_id="3efd2355baf74dbc9e4761c40a948ba3" sys_domain="global" table="x_snc_army_vehic_0_vehicle_registration" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.begin_split</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-12 17:31:52</sys_created_on>
+            <sys_id>ff1b46680fc34fbab1765f0eb44d9452</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Request Details" display_value="Request Details" name="x_snc_army_vehic_0_vehicle_registration" sys_domain="global" view="Default view">3efd2355baf74dbc9e4761c40a948ba3</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-12 17:31:52</sys_updated_on>
+            <sys_user/>
+            <type>.begin_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>x_snc_army_vehic_0_facility</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-12 17:31:52</sys_created_on>
+            <sys_id>1f52ad87a7034d68b19f6deb4105c2ab</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Request Details" display_value="Request Details" name="x_snc_army_vehic_0_vehicle_registration" sys_domain="global" view="Default view">3efd2355baf74dbc9e4761c40a948ba3</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-12 17:31:52</sys_updated_on>
+            <sys_user/>
+            <type>element</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>x_snc_army_vehic_0_pass_type</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-12 17:31:52</sys_created_on>
+            <sys_id>6e7b2ced534c405186d15053238ae027</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Request Details" display_value="Request Details" name="x_snc_army_vehic_0_vehicle_registration" sys_domain="global" view="Default view">3efd2355baf74dbc9e4761c40a948ba3</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-12 17:31:52</sys_updated_on>
+            <sys_user/>
+            <type>element</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>x_snc_army_vehic_0_justification</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-12 17:31:52</sys_created_on>
+            <sys_id>03c9c40891514a7988bc78a4498faaf5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Request Details" display_value="Request Details" name="x_snc_army_vehic_0_vehicle_registration" sys_domain="global" view="Default view">3efd2355baf74dbc9e4761c40a948ba3</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-12 17:31:52</sys_updated_on>
+            <sys_user/>
+            <type>element</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>10</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-12 17:31:52</sys_created_on>
+            <sys_id>5d973630afd549af9a600f4a87023ce2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Request Details" display_value="Request Details" name="x_snc_army_vehic_0_vehicle_registration" sys_domain="global" view="Default view">3efd2355baf74dbc9e4761c40a948ba3</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-12 17:31:52</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>x_snc_army_vehic_0_license_plate_number</element>
+            <position>11</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-12 17:31:52</sys_created_on>
+            <sys_id>664dab4285204daab5cd1fb3868fc441</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Request Details" display_value="Request Details" name="x_snc_army_vehic_0_vehicle_registration" sys_domain="global" view="Default view">3efd2355baf74dbc9e4761c40a948ba3</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-12 17:31:52</sys_updated_on>
+            <sys_user/>
+            <type>element</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>x_snc_army_vehic_0_start_date</element>
+            <position>12</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-12 17:31:52</sys_created_on>
+            <sys_id>c5cea441e8d44888953b189b9aaf9869</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Request Details" display_value="Request Details" name="x_snc_army_vehic_0_vehicle_registration" sys_domain="global" view="Default view">3efd2355baf74dbc9e4761c40a948ba3</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-12 17:31:52</sys_updated_on>
+            <sys_user/>
+            <type>element</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>x_snc_army_vehic_0_end_date</element>
+            <position>13</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-12 17:31:52</sys_created_on>
+            <sys_id>e2bc4a8d90884654b17ee0b8dc41dac3</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Request Details" display_value="Request Details" name="x_snc_army_vehic_0_vehicle_registration" sys_domain="global" view="Default view">3efd2355baf74dbc9e4761c40a948ba3</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-12 17:31:52</sys_updated_on>
+            <sys_user/>
+            <type>element</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.end_split</element>
+            <position>20</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-12 17:31:52</sys_created_on>
+            <sys_id>9f6617efcdf84136aa2ece8da616be53</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Request Details" display_value="Request Details" name="x_snc_army_vehic_0_vehicle_registration" sys_domain="global" view="Default view">3efd2355baf74dbc9e4761c40a948ba3</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-12 17:31:52</sys_updated_on>
+            <sys_user/>
+            <type>.end_split</type>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>Request Details</caption>
+            <header>false</header>
+            <name>x_snc_army_vehic_0_vehicle_registration</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-12 17:31:52</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>3efd2355baf74dbc9e4761c40a948ba3</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_snc_army_vehic_0_vehicle_registration</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Army Vehicle Registration" source="x_snc_army_vehic_0">e5e51a312f7c0b543172ef4fafa4e34c</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Army Vehicle Registration">e5e51a312f7c0b543172ef4fafa4e34c</sys_scope>
+            <sys_update_name>sys_ui_section_3efd2355baf74dbc9e4761c40a948ba3</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-12 17:31:52</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
     </sys_ui_section>
-  </sys_ui_section>
 </record_update>

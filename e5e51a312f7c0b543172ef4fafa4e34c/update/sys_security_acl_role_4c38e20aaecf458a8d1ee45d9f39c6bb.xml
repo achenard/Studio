@@ -1,9 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
-  <sys_security_acl_role action="INSERT_OR_UPDATE">
-    <sys_id>4c38e20aaecf458a8d1ee45d9f39c6bb</sys_id>
-    <sys_scope display_value="x_snc_army_vehic_0">e5e51a312f7c0b543172ef4fafa4e34c</sys_scope>
-    <sys_update_name>sys_security_acl_role_4c38e20aaecf458a8d1ee45d9f39c6bb</sys_update_name>
-    <sys_security_acl>3881800a7e9948b69dc6ca8107976484</sys_security_acl>
-    <sys_user_role name="x_snc_army_vehic_0.office_manager">a9cb1bb9818d419584129c49a192f23e</sys_user_role>
-  </sys_security_acl_role>
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-12 17:31:50</sys_created_on>
+        <sys_id>4c38e20aaecf458a8d1ee45d9f39c6bb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_army_vehic_0_vehicle_registration.</sys_name>
+        <sys_package display_value="Army Vehicle Registration" source="x_snc_army_vehic_0">e5e51a312f7c0b543172ef4fafa4e34c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Army Vehicle Registration">e5e51a312f7c0b543172ef4fafa4e34c</sys_scope>
+        <sys_security_acl display_value="x_snc_army_vehic_0_vehicle_registration">3881800a7e9948b69dc6ca8107976484</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_4c38e20aaecf458a8d1ee45d9f39c6bb</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-12 17:31:50</sys_updated_on>
+        <sys_user_role display_value="x_snc_army_vehic_0.office_manager" name="x_snc_army_vehic_0.office_manager">a9cb1bb9818d419584129c49a192f23e</sys_user_role>
+    </sys_security_acl_role>
 </record_update>
